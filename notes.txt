@@ -1,0 +1,50 @@
+GUI = Pronounced "Gooey" = Graphic User Interface
+
+OK alright so we have our back we'll use interface OK and then you see I have my very bloated very inflated hard drive here thank you the surge thank you to Remo for feeding my hard drive with good information that's what that's what we're here to do they're contributing to my to to my efforts of data hoarding Mr. Shaw you have a question this is the same as terminal when you're using a Mac
+
+
+Basically takes the command you give it in and tries to make it run like bash as or as closely as possible
+
+
+Figure out what base is
+
+We're expected to know Linux and navigate the file system. 
+Windows Git bash is a linux cousin. 
+
+
+CMD pwd
+pwd = print working directory
+
+Will generate the directory you're in. 
+
+CMD ls
+ls = list 
+Will list the directories in the current location
+
+CMD cd
+Cd= change directory 
+
+
+CMD Clear
+Clear = cleans the screen 
+
+
+CMD cd .. 
+Cd .. = Go back in the directory screen. 
+Will move up to the previous file path. 
+
+
+
+The Tab key will auto fill the directory in Git Bash
+
+
+CMD Mkdir
+Mkdir = make directory 
+
+CMD touch
+
+Touch = the way to create files. 
+
+CMD rm
+RM - remove a file
+
